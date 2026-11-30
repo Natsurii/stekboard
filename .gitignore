@@ -1,0 +1,36 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Node / Preact
+node_modules/
+dist/
+*.tsbuildinfo
+.pnpm-store/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Enrollment file — issued per directory, never committed
+.stek/connection
+
+# Supabase local stack
+supabase/.branches
+supabase/.temp
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+
+# Editors / OS
+.idea/
+.DS_Store
+*.swp
+
+# Agent runtime state
+.omo/

@@ -1,0 +1,26 @@
+# Local Supabase stack for parity with the hosted project.
+# The hosted project is provisioned by terraform/; this file mirrors it locally.
+project_id = "stekboard"
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[db.seed]
+enabled = true
+
+[api]
+port = 54321
+schemas = ["public"]
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:5173"
+
+[storage]
+enabled = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false

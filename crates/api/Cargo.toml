@@ -1,0 +1,11 @@
+[package]
+name = "stekboard-api"
+description = "/v1 HTTP transport."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+stekboard-core.workspace = true

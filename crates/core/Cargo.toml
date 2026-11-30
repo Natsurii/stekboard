@@ -1,0 +1,10 @@
+[package]
+name = "stekboard-core"
+description = "State machine, ownership, and authz. The only owner of behaviour."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
